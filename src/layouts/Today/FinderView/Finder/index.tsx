@@ -7,7 +7,7 @@ import Image from 'next/image'
 import empty from './empty.png'
 
 export type FinderProps = {
-  videoRef: React.RefObject<HTMLVideoElement>
+  videoRef: React.RefObject<HTMLVideoElement | null>
   image?: Blob
   isAnimating?: boolean
 }
